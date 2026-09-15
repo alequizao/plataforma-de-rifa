@@ -1,3 +1,7 @@
+/*
+ * Plataforma de Rifa · Desenvolvido por Alequizao <alequizao.dev@gmail.com>
+ * https://github.com/alequizao · © 2026 Alequizao. Todos os direitos reservados.
+ */
 if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {   navigator.serviceWorker.register('/sw.js').then(function(registration) {
             console.log('ServiceWorker registration :', registration.scope);

@@ -1,3 +1,7 @@
+/*
+ * Plataforma de Rifa · Desenvolvido por Alequizao <alequizao.dev@gmail.com>
+ * https://github.com/alequizao · © 2026 Alequizao. Todos os direitos reservados.
+ */
 /*!
  * bsCustomFileInput v1.3.4 (https://github.com/Johann-S/bs-custom-file-input)
  * Copyright 2018 - 2020 Johann-S <johann.servoire@gmail.com>
