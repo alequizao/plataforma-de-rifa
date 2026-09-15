@@ -1,7 +1,3 @@
-/*
- * Plataforma de Rifa · Desenvolvido por Alequizao <alequizao.dev@gmail.com>
- * https://github.com/alequizao · © 2026 Alequizao. Todos os direitos reservados.
- */
 /*! RowReorder 1.2.8
  * 2015-2020 SpryMedia Ltd - datatables.net/license
  */

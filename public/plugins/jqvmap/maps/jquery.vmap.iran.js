@@ -1,7 +1,3 @@
-/*
- * Plataforma de Rifa · Desenvolvido por Alequizao <alequizao.dev@gmail.com>
- * https://github.com/alequizao · © 2026 Alequizao. Todos os direitos reservados.
- */
 /**
 	Iran Vector Map
 	Created By Mahmoud Eskandari E-mail:info@webafrooz.com

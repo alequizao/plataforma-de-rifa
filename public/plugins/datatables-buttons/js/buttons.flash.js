@@ -1,7 +1,3 @@
-/*
- * Plataforma de Rifa · Desenvolvido por Alequizao <alequizao.dev@gmail.com>
- * https://github.com/alequizao · © 2026 Alequizao. Todos os direitos reservados.
- */
 /*!
  * Flash export buttons for Buttons and DataTables.
  * 2015 SpryMedia Ltd - datatables.net/license

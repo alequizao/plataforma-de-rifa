@@ -1,9 +1,5 @@
 <?php
 /*
- * Plataforma de Rifa · Desenvolvido por Alequizao <alequizao.dev@gmail.com>
- * https://github.com/alequizao · © 2026 Alequizao. Todos os direitos reservados.
- */
-/*
 # Biblioteca de funções para geração da linha do Pix copia e cola
 # cujo texto é utilizado para a geração do QRCode para recebimento
 # de pagamentos através do Pix do Banco Central.

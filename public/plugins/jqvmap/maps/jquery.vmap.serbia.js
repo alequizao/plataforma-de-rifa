@@ -1,8 +1,4 @@
 /*
- * Plataforma de Rifa · Desenvolvido por Alequizao <alequizao.dev@gmail.com>
- * https://github.com/alequizao · © 2026 Alequizao. Todos os direitos reservados.
- */
-/*
  * Map of Serbia
  * @author: Đorđe Jocić <http://www.djordjejocic.com/>
  * @source: https://upload.wikimedia.org/wikipedia/commons/2/29/Serbia_location_map_%28with_Kosovo%29.svg

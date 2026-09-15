@@ -1,7 +1,3 @@
-/*
- * Plataforma de Rifa · Desenvolvido por Alequizao <alequizao.dev@gmail.com>
- * https://github.com/alequizao · © 2026 Alequizao. Todos os direitos reservados.
- */
 /* Flot plugin for stacking data sets rather than overlaying them.
 
 Copyright (c) 2007-2014 IOLA and Ole Laursen.
